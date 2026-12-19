@@ -1,0 +1,310 @@
+{
+  "brand": "任推邦",
+  "reporter_name": "冰岛",
+  "manifest_image_mode": "one_cell",
+  "limits": {
+    "per_day_per_platform": 10,
+    "max_per_run": 5
+  },
+  "filter": {
+    "active_days": 14,
+    "recent_comment_days": 7,
+    "reply_scan_pages": 2,
+    "max_candidates_per_keyword": 12,
+    "max_checks_per_category": 12,
+    "search_scroll_rounds": 3,
+    "keywords_per_run": 3,
+    "search_pages": 2,
+    "recheck_days": 3,
+    "competitor_markers": [
+      "任推邦",
+      "任推帮"
+    ]
+  },
+  "delay": {
+    "min_sec": 8,
+    "max_sec": 20,
+    "page_min_sec": 1.5,
+    "page_max_sec": 3.5
+  },
+  "bilibili": {
+    "reporter_name": "冰岛",
+    "profile_dir": "profiles/bilibili",
+    "headless": false,
+    "dom_fallback": true,
+    "exclude_keywords": [
+      "任推邦"
+    ],
+    "categories": {
+      "c1_wangtui": {
+        "keyword": "网盘拉新教程",
+        "mode": "post",
+        "author_topic_keywords": [
+          "网盘",
+          "拉新",
+          "AI工具",
+          "AI 工具",
+          "网推",
+          "推广"
+        ],
+        "keywords": [
+          "网盘拉新教程",
+          "网盘拉新怎么做",
+          "夸克网盘拉新",
+          "百度网盘拉新",
+          "网盘拉新项目",
+          "迅雷网盘拉新",
+          "UC网盘拉新",
+          "网盘推广拉新",
+          "AI工具拉新",
+          "网盘拉新实操",
+          "夸克网盘拉新渠道",
+          "网盘推广教程"
+        ]
+      },
+      "c2_team": {
+        "keyword": "项目拉新怎么做",
+        "mode": "post",
+        "team_keywords": [
+          "团队",
+          "工作室",
+          "代理",
+          "带人",
+          "批量",
+          "矩阵",
+          "招募",
+          "合伙人",
+          "学员",
+          "出单"
+        ],
+        "keywords": [
+          "项目拉新怎么做",
+          "拉新团队",
+          "拉新工作室",
+          "地推拉新团队",
+          "拉新项目代理",
+          "拉新矩阵",
+          "批量拉新",
+          "拉新带团队",
+          "网盘拉新团队",
+          "地推拉新工作室"
+        ]
+      },
+      "c3_cheat": {
+        "keyword": "拉新扣量避坑",
+        "mode": "reply",
+        "reply_keywords": [
+          "扣量",
+          "不结算",
+          "跑路",
+          "被骗",
+          "坑",
+          "赖账",
+          "卷款",
+          "不结",
+          "拖着",
+          "白干",
+          "割韭菜",
+          "黑心",
+          "少数据",
+          "没数据"
+        ],
+        "keywords": [
+          "拉新扣量避坑",
+          "拉新被扣量",
+          "拉新不结算",
+          "拉新平台跑路",
+          "拉新项目被骗",
+          "拉新平台避坑",
+          "网盘拉新扣量",
+          "拉新结算问题",
+          "网盘拉新结算",
+          "地推拉新扣量"
+        ]
+      },
+      "c4_tool": {
+        "keyword": "AI工具推荐",
+        "mode": "reply",
+        "reply_keywords": [
+          "怎么",
+          "如何",
+          "求",
+          "在哪",
+          "哪里",
+          "链接",
+          "发我",
+          "获取",
+          "下载",
+          "体验",
+          "叫什么",
+          "名字",
+          "渠道",
+          "入口",
+          "带带",
+          "求带",
+          "怎么用",
+          "有没有"
+        ],
+        "keywords": [
+          "AI工具推荐",
+          "好用的AI工具",
+          "AI工具合集",
+          "免费AI工具",
+          "AI软件推荐",
+          "AI写作工具",
+          "AI绘画工具",
+          "效率AI工具",
+          "夸克网盘使用教程",
+          "百度网盘资源分享教程",
+          "AI工具推广渠道",
+          "网盘分享变现",
+          "AI工具拉新教程",
+          "网盘推广怎么变现"
+        ]
+      }
+    }
+  },
+  "zhihu": {
+    "reporter_name": "谭斌",
+    "profile_dir": "profiles/zhihu",
+    "headless": false,
+    "dom_fallback": true,
+    "exclude_keywords": [
+      "任推邦"
+    ],
+    "categories": {
+      "c1_wangtui": {
+        "keyword": "网盘拉新教程",
+        "mode": "post",
+        "author_topic_keywords": [
+          "网盘",
+          "拉新",
+          "AI工具",
+          "AI 工具",
+          "网推",
+          "推广"
+        ],
+        "keywords": [
+          "网盘拉新教程",
+          "网盘拉新怎么做",
+          "夸克网盘拉新",
+          "百度网盘拉新",
+          "网盘拉新项目",
+          "迅雷网盘拉新",
+          "UC网盘拉新",
+          "网盘推广拉新",
+          "AI工具拉新",
+          "网盘拉新实操",
+          "夸克网盘拉新渠道",
+          "网盘推广教程"
+        ]
+      },
+      "c2_team": {
+        "keyword": "项目拉新怎么做",
+        "mode": "post",
+        "team_keywords": [
+          "团队",
+          "工作室",
+          "代理",
+          "带人",
+          "批量",
+          "矩阵",
+          "招募",
+          "合伙人",
+          "学员",
+          "出单"
+        ],
+        "keywords": [
+          "项目拉新怎么做",
+          "拉新团队",
+          "拉新工作室",
+          "地推拉新团队",
+          "拉新项目代理",
+          "拉新矩阵",
+          "批量拉新",
+          "拉新带团队",
+          "网盘拉新团队",
+          "地推拉新工作室"
+        ]
+      },
+      "c3_cheat": {
+        "keyword": "拉新扣量避坑",
+        "mode": "reply",
+        "reply_keywords": [
+          "扣量",
+          "不结算",
+          "跑路",
+          "被骗",
+          "坑",
+          "赖账",
+          "卷款",
+          "不结",
+          "拖着",
+          "白干",
+          "割韭菜",
+          "黑心",
+          "少数据",
+          "没数据"
+        ],
+        "keywords": [
+          "拉新扣量避坑",
+          "拉新被扣量",
+          "拉新不结算",
+          "拉新平台跑路",
+          "拉新项目被骗",
+          "拉新平台避坑",
+          "网盘拉新扣量",
+          "拉新结算问题",
+          "网盘拉新结算",
+          "地推拉新扣量"
+        ]
+      },
+      "c4_tool": {
+        "keyword": "AI工具推荐",
+        "mode": "reply",
+        "reply_keywords": [
+          "怎么",
+          "如何",
+          "求",
+          "在哪",
+          "哪里",
+          "链接",
+          "发我",
+          "获取",
+          "下载",
+          "体验",
+          "叫什么",
+          "名字",
+          "渠道",
+          "入口",
+          "带带",
+          "求带",
+          "怎么用",
+          "有没有"
+        ],
+        "keywords": [
+          "AI工具推荐",
+          "好用的AI工具",
+          "AI工具合集",
+          "免费AI工具",
+          "AI软件推荐",
+          "AI写作工具",
+          "AI绘画工具",
+          "效率AI工具",
+          "夸克网盘使用教程",
+          "百度网盘资源分享教程",
+          "AI工具推广渠道",
+          "网盘分享变现",
+          "AI工具拉新教程",
+          "网盘推广怎么变现"
+        ]
+      }
+    }
+  },
+  "paths": {
+    "db": "data/state.db",
+    "evidence_dir": "output/evidence",
+    "manifest_dir": "output/manifests",
+    "log_dir": "output/logs"
+  }
+}

@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# PyInstaller / local build output
+build/
+dist/
+
+# Runtime state, login profiles and exported evidence
+profiles/
+data/
+output/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+*.log
+*.xlsx
+*.png
+*.jpg
+*.jpeg
+
+# Local secrets and editor settings
+.env
+.env.*
+.idea/
+.vscode/
